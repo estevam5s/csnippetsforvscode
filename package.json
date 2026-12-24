@@ -1,0 +1,76 @@
+{
+  "name": "csnippetsforvscode",
+  "displayName": "C and C++ Snippets for VSCode",
+  "description": "C Language Snippets for advanced in VSCode",
+  "version": "1.0.7",
+  "publisher": "EstevamSouza",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/csnippetsforvscode.git"
+  },
+  "preview": true,
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/csnippetsforvscode/issues"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.45.0"
+  },
+  "galleryBanner": {
+    "color": "#1b1f23",
+    "theme": "dark"
+  },
+  "categories": [
+    "Snippets",
+    "Formatters",
+    "Linters",
+    "Programming Languages",
+    "Education"
+  ],
+  "keywords": [
+    "C",
+    "C++",
+    "snippets",
+    "C Language",
+    "C Language",
+    "C Programs",
+    "C Language Programs"
+  ],
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "c",
+        "path": "./snippets/clang.json"
+      },
+      {
+        "language": "c",
+        "path": "./snippets/cprog.json"
+      },
+      {
+        "language": "c",
+        "path": "./snippets/chelp.json"
+      },
+      {
+        "language": "c",
+        "path": "./snippets/cheader.json"
+      }
+    ]
+  },
+  "homepage": "https://github.com/estevam5s/csnippetsforvscode#readme"
+}
